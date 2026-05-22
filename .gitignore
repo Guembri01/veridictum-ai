@@ -89,3 +89,10 @@ AUDIT_REPORT_FINAL.md
 AUDIT_FIXES_APPLIED.md
 
 # Note: docs/screenshots/ IS committed — do not ignore it.
+# Local auth token captures (never commit)
+*.tok
+*.token
+.tok
+.token
+**/.tok
+**/.token
