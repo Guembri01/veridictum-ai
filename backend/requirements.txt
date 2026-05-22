@@ -42,7 +42,7 @@ aiosmtplib==3.0.1
 
 # --- PDF generation ---
 reportlab==4.2.5
-Pillow==11.0.0
+Pillow==12.2.0
 
 # --- Logging ---
 structlog==24.4.0
