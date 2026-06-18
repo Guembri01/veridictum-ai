@@ -35,7 +35,7 @@ azure-storage-blob==12.24.0
 
 # --- Task queue ---
 celery[redis]==5.4.0
-redis[hiredis]==5.2.1
+redis[hiredis]==7.4.0
 
 # --- Email ---
 aiosmtplib==3.0.1
