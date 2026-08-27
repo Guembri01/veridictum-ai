@@ -38,7 +38,7 @@ celery[redis]==5.4.0
 redis[hiredis]==5.2.1
 
 # --- Email ---
-aiosmtplib==3.0.1
+aiosmtplib==5.1.2
 
 # --- PDF generation ---
 reportlab==4.2.5
